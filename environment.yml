@@ -1,0 +1,15 @@
+name: titanic-reproducible-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - jupyter
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - requests
+  - pip:
+      - nbformat
